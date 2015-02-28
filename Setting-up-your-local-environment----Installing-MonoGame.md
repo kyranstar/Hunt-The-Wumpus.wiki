@@ -8,7 +8,7 @@ MonoGame is an open-source implementation of Microsoft's XNA framework. To devel
 
 Once you have installed all the prerequisites, Open Visual Studio and confirm that the MonoGame projects have been successfully added. Open `FILE -> New -> Project...` and make sure that the "MonoGame" project group is available:
 
-*Image coming soon...*
+![](https://raw.githubusercontent.com/wiki/kyranstar/Hunt-The-Wumpus/images/VisualStudio-MonoGame-project-type.png)
 
 ## Mac / Linux
 
