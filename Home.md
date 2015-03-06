@@ -3,6 +3,7 @@ Welcome to the Hunt-The-Wumpus wiki!
 Instructions for setting up your PC to open our Visual Studio projects can be found here: [Setting up your local environment (Installing MonoGame)](Setting-up-your-local-environment-(Installing-MonoGame)).
 
 **Team emails**
+
 sonia.skarbek@gmail.com - Sonia
 
 nbykov08@hotmail.com - Nikolay
