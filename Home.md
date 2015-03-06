@@ -21,3 +21,4 @@ Fraliu@microsoft.com - Frank
 You can download the official "Hunt the Wumpus" spec documents below.
 - [Game Spec](documents/Game Specification.docx)
 - [Object descriptions](documents/Object Descriptions.docx)
+- [Online flowchart collaboration](https://cacoo.com/diagrams/)
